@@ -202,4 +202,4 @@ Se utilizó Grok (xAI) como apoyo para organizar el documento, verificar cálcul
 | Respuestas a preguntas de análisis     |PEÑA REYES YISHAQ |
 | Elaboración del documento              |PEÑA REYES YISHAQ |
 
-P02: README principal de la práctica 2
+
