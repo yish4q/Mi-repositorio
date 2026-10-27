@@ -42,4 +42,4 @@
 - **Presupuesto de error:** **432 minutos**
 - **Alertas:** 50 % y 100 % del presupuesto
 - **Política:** Misma que el SLO 1
-- **Responsable:** [Tu Nombre]
+- **Responsable:** PEÑA REYES YISHAQ 
