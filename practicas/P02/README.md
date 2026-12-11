@@ -2,7 +2,7 @@ Práctica 2 – Acuerdo de Nivel de Servicio (SLA) y Diseño de SLOs
 
 **Asignatura:** Sistemas Distribuidos · Grupo 7CV1  
 **Semestre:** 27/1  
-**Alumno(s):** Peña Reyes Oscar Yishaq, Santos Garduño Hugo  
+**Alumno(s):** Peña Reyes Oscar Yishaq, Santos Garduño Hugo, Angel Perez Alejandro 
 **Proyecto:** Tienda Online Simple (API de productos, carrito y pedidos)  
 **Proveedor de nube:** Amazon Web Services (AWS)  
 **Fecha de entrega:** 
@@ -163,9 +163,9 @@ Si ya se consumió el 80% del presupuesto de error en la primera semana, **no se
 - [x] docs/slo.md con 3 SLOs
 - [x] Cláusula de SLA del proyecto
 - [x] Respuestas a las 6 preguntas
-- [ ] Capturas de las páginas de SLA
-- [ ] Monitor sintético (bonus)
-- [ ] Bitácora del día
+- [x] Capturas de las páginas de SLA
+- [x] Monitor sintético (bonus)
+- [x] Bitácora del día
 
 ---
 
